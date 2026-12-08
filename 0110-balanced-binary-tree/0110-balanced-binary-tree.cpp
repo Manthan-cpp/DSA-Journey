@@ -11,24 +11,22 @@
  */
 class Solution {
 public:
-    int height(TreeNode* root){
+    pair<bool,int> isBalancedFast(TreeNode* root){
         if(root==NULL){
-            return 0;
+            pair<bool,int>p=make_pair(true,0);
+            return p;
         }
-        int left=height(root->left);
-        int right=height(root->right);
-        return max(left,right)+1;
+        pair<bool,int> left=isBalancedFast(root->left);
+        pair<bool,int> right=isBalancedFast(root->right);
+        bool leftAns=left.first;
+        bool rightAns=right.first;
+        bool diff=abs(left.second-right.second)<=1;
+        pair<bool,int> ans;
+        ans.second=max(left.second,right.second)+1;
+        ans.first=leftAns && rightAns && diff;
+        return ans;
     }
     bool isBalanced(TreeNode* root) {
-        if(root==NULL){
-            return true;
-        }
-        bool left=isBalanced(root->left);
-        bool right=isBalanced(root->right);
-        bool diff=abs(height(root->right)-(height(root->left)))<=1;
-        if(left && right && diff){
-            return true;
-        }
-        return false;
+        return isBalancedFast(root).first;
     }
 };
