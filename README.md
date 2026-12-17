@@ -749,6 +749,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manthan-cpp/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
+| [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Manthan-cpp/Leet-Code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -764,6 +765,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/Manthan-cpp/Leet-Code/tree/master/0301-remove-invalid-parentheses) |
 | [0672-bulb-switcher-ii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manthan-cpp/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
+| [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Manthan-cpp/Leet-Code/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Manthan-cpp/Leet-Code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Counting Sort
@@ -939,6 +941,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Manthan-cpp/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Manthan-cpp/Leet-Code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search Tree
@@ -957,6 +960,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Manthan-cpp/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
+| [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Manthan-cpp/Leet-Code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
