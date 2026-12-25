@@ -759,6 +759,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0337-house-robber-iii) |
 | [0437-path-sum-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Manthan-cpp/Leet-Code/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manthan-cpp/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
@@ -777,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/Manthan-cpp/Leet-Code/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/Manthan-cpp/Leet-Code/tree/master/0301-remove-invalid-parentheses) |
+| [0617-merge-two-binary-trees](https://github.com/Manthan-cpp/Leet-Code/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Manthan-cpp/Leet-Code/tree/master/1202-smallest-string-with-swaps) |
 | [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
@@ -962,6 +964,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0337-house-robber-iii) |
 | [0437-path-sum-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Manthan-cpp/Leet-Code/tree/master/0617-merge-two-binary-trees) |
 | [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Manthan-cpp/Leet-Code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -988,6 +991,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0337-house-robber-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0337-house-robber-iii) |
 | [0437-path-sum-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
+| [0617-merge-two-binary-trees](https://github.com/Manthan-cpp/Leet-Code/tree/master/0617-merge-two-binary-trees) |
 | [1302-deepest-leaves-sum](https://github.com/Manthan-cpp/Leet-Code/tree/master/1302-deepest-leaves-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Manthan-cpp/Leet-Code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
