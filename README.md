@@ -463,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0227-basic-calculator-ii) |
 | [0241-different-ways-to-add-parentheses](https://github.com/Manthan-cpp/Leet-Code/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/Manthan-cpp/Leet-Code/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/Manthan-cpp/Leet-Code/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/Manthan-cpp/Leet-Code/tree/master/0273-integer-to-english-words) |
 | [0301-remove-invalid-parentheses](https://github.com/Manthan-cpp/Leet-Code/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/Manthan-cpp/Leet-Code/tree/master/0344-reverse-string) |
@@ -613,6 +614,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Manthan-cpp/Leet-Code/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/Manthan-cpp/Leet-Code/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0090-subsets-ii) |
+| [0257-binary-tree-paths](https://github.com/Manthan-cpp/Leet-Code/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/Manthan-cpp/Leet-Code/tree/master/0301-remove-invalid-parentheses) |
 | [0679-24-game](https://github.com/Manthan-cpp/Leet-Code/tree/master/0679-24-game) |
 ## Stack
@@ -761,6 +763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Manthan-cpp/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Manthan-cpp/Leet-Code/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/Manthan-cpp/Leet-Code/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0437-path-sum-iii) |
@@ -969,6 +972,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Manthan-cpp/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Manthan-cpp/Leet-Code/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/Manthan-cpp/Leet-Code/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0437-path-sum-iii) |
@@ -997,6 +1001,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/Manthan-cpp/Leet-Code/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manthan-cpp/Leet-Code/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Manthan-cpp/Leet-Code/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0337-house-robber-iii) |
 | [0404-sum-of-left-leaves](https://github.com/Manthan-cpp/Leet-Code/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/Manthan-cpp/Leet-Code/tree/master/0437-path-sum-iii) |
